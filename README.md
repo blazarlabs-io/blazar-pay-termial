@@ -25,6 +25,11 @@ Run `npm test` for the unit tests. See QUICK_START.md.
 M3 runs on Cardano preprod only (BTC bridged from Bitcoin testnet3) against the custodial demo
 backend `https://blazar-api.cardano.vip`. Contactless transport: a static NFC tag on the case (see DOCUMENTATION.md, NFC Tag) and BLE. The terminal never authorizes,
 signs or sends payments, and nothing is written to it over BLE. Node.js 18+ is required.
+
+Project Catalyst 1200128, Milestone 5, uses a backend build in which the payer's phone signs every
+payment (`blazar-hydra` pull request #92). The NFC tag content and the terminal's read-only role
+are the same there.
+
 One-shot setup on a Raspberry Pi:
 
 ```bash
